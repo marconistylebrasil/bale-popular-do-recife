@@ -104,7 +104,7 @@ function aplicarDadosBPR(site={}){
   aplicarReconhecimentos(site.reconhecimentos);
   aplicarTimeline(site.timeline);
   aplicarEquipe(site.equipe);
-  aplicarAgenda(site.agenda);
+  // A agenda pública agora é gerenciada pelo aplicativo IBEA.
   aplicarEspetaculos(site.espetaculos);
   aplicarAcervo(site.acervo);
 }
