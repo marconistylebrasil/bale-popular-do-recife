@@ -262,3 +262,7 @@ footer>p:last-of-type{grid-column:3;justify-self:end;text-align:right}
 footer .bpr-credit-group img{background:#f5f0e7;padding:14px;border-radius:8px;box-sizing:content-box}
 @media(max-width:900px){footer{grid-template-columns:1fr 1fr;align-items:center;gap:24px}footer .bpr-credits{grid-column:1/-1}footer>.brand{grid-column:1}footer>p:nth-last-child(2){grid-column:2;justify-self:end;text-align:right}footer>p:last-of-type{grid-column:1/-1;justify-self:center;text-align:center}}
 @media(max-width:560px){footer{grid-template-columns:1fr;justify-items:center;text-align:center;padding:42px 6vw;gap:18px}footer .bpr-credits,footer>.brand,footer>p:nth-last-child(2),footer>p:last-of-type{grid-column:1;justify-self:center;text-align:center}footer>.brand{justify-content:center}footer .bpr-credits{padding-bottom:28px;margin-bottom:8px}}
+
+/* Mantenedores Culturais — espaço responsivo para o menu adicional. */
+@media(min-width:901px){.site-header .brand{flex-shrink:0}.site-header nav{flex-wrap:wrap;align-items:center;justify-content:flex-end;row-gap:10px;min-width:0}.site-header nav a{white-space:nowrap}}
+@media(max-width:900px){.site-header.open nav{max-height:calc(100dvh - 68px);overflow-y:auto}}
